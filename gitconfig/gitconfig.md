@@ -1,7 +1,7 @@
 # git 使用技巧
 ## ssh key配置
 ```
-ssh-keygen -t
+ssh-keygen -t rsa -C "xxx@xxx.com"
 cat ~/.ssh/id_rsa.pub
 ```
 
